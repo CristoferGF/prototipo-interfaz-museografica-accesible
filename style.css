@@ -479,3 +479,37 @@ body {
 .nfc-sim-submit-btn:hover {
   background-color: #ffea70;
 }
+
+.nfc-sim-hidden {
+  display: none !important;
+}
+
+.nfc-sim-restore-btn {
+  position: fixed;
+  bottom: 0.75rem;
+  right: 1rem;
+  z-index: 10000;
+  background-color: rgba(18, 18, 18, 0.9);
+  border: 1px solid #333333;
+  color: #aaaaaa;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nfc-sim-restore-btn:hover {
+  border-color: var(--base-gold);
+  color: var(--base-gold);
+}
+
+.coworker-space-action:focus-visible,
+.coworker-action-btn:focus-visible,
+.nfc-sim-header:focus-visible,
+.nfc-sim-btn:focus-visible,
+.nfc-sim-submit-btn:focus-visible,
+.nfc-sim-restore-btn:focus-visible {
+  outline: 3px solid var(--base-gold);
+  outline-offset: 2px;
+}

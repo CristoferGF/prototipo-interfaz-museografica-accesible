@@ -1,67 +1,153 @@
 {
-  "044BFA197F6180": {
-    "title": "Spiral Ammonite",
+  "ammonite": {
+    "id": "ammonite",
+    "uid": "044BFA197F6180",
+    "nombre": "Spiral Ammonite",
     "scientificName": "Nautilus macrocephalus",
-    "description": "Esta vista frontal del espécimen revela el crecimiento logarítmico de la cámara. Las suturas visibles son indicativas de un individuo adulto en el periodo Cretácico Superior.",
-    "origin": "Cordillera Real",
-    "age": "120M Años",
-    "tagId": "04:4B:FA:19:7F:61:80",
-    "signal": "EXCELENTE (-45dBm)",
-    "audioNarrator": "Voz Narrador A (Masculino)",
-    "section": "Audio Guía: Sección 04/12",
-    "duration": 320,
-    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    "descripcion": "Esta vista frontal del espécimen revela el crecimiento logarítmico de la cámara. Las suturas visibles son indicativas de un individuo adulto en el periodo Cretácico Superior.",
+    "origen": "Cordillera Real",
+    "antiguedad": "120M Años",
+    "duracion": 90,
+    "imagen": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23ffd700' stroke-width='3'><path d='M50 50 A 5 5 0 0 1 55 50 A 10 10 0 0 1 45 60 A 20 20 0 0 1 30 40 A 30 30 0 0 1 70 30 A 40 40 0 0 1 80 75 A 45 45 0 0 1 20 80' stroke-linecap='round'/></svg>",
+    "cues": [
+      { "ms": 1500, "dur": 200, "tipo": "alerta_suave" },
+      { "ms": 28000, "dur": 300, "tipo": "pulso_relieve" },
+      { "ms": 70000, "dur": 400, "tipo": "doble_pulso" }
+    ],
+    "transcript": {
+      "narrativo": [
+        { "inicioSeg": 0, "texto": "Bienvenidos a la exhibición del ammonite espiral prehistórico." },
+        { "inicioSeg": 12, "texto": "Este fósil de Nautilus macrocephalus procede de las formaciones de la Cordillera Real." },
+        { "inicioSeg": 28, "texto": "Observa el patrón logarítmico de su concha fósil perfectamente conservada." },
+        { "inicioSeg": 50, "texto": "Las suturas visibles indican un individuo maduro que surcó los mares del periodo Cretácico." },
+        { "inicioSeg": 72, "texto": "Su compleja arquitectura interna regulaba la flotabilidad hidrostática en aguas profundas." }
+      ],
+      "descriptivo": [
+        { "inicioSeg": 0, "texto": "Fósil en forma de espiral plana con un diámetro aproximado de quince centímetros." },
+        { "inicioSeg": 15, "texto": "Su superficie externa presenta costillas transversales regulares en relieve perceptible al tacto." },
+        { "inicioSeg": 38, "texto": "El centro de la espiral exhibe cámaras concéntricas tabicadas de notable nitidez." },
+        { "inicioSeg": 65, "texto": "La textura mineralizada es fría y pétrea, con sutiles tonalidades ocres y grisáceas." }
+      ]
+    }
   },
-  "04D0241B7F6180": {
-    "title": "Trilobite Fossil",
+  "trilobite": {
+    "id": "trilobite",
+    "uid": "04D0241B7F6180",
+    "nombre": "Trilobite Fossil",
     "scientificName": "Elrathia kingii",
-    "description": "Este trilobite del periodo Cámbrico presenta un exoesqueleto perfectamente segmentado. Su morfología revela adaptaciones avanzadas para la vida bentónica marina en aguas poco profundas de los océanos ancestrales.",
-    "origin": "Desierto de Atacama",
-    "age": "500M Años",
-    "tagId": "04:D0:24:1B:7F:61:80",
-    "signal": "BUENA (-60dBm)",
-    "audioNarrator": "Voz Narradora B (Femenina)",
-    "section": "Audio Guía: Sección 01/08",
-    "duration": 225,
-    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    "descripcion": "Este trilobite del periodo Cámbrico presenta un exoesqueleto perfectamente segmentado. Su morfología revela adaptaciones avanzadas para la vida bentónica marina en aguas poco profundas de los océanos ancestrales.",
+    "origen": "Desierto de Atacama",
+    "antiguedad": "500M Años",
+    "duracion": 85,
+    "imagen": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23ffd700' stroke-width='3'><ellipse cx='50' cy='50' rx='25' ry='38'/><line x1='50' y1='15' x2='50' y2='85'/><path d='M25 35 Q 50 40 75 35 M25 50 Q 50 55 75 50 M25 65 Q 50 70 75 65'/></svg>",
+    "cues": [
+      { "ms": 1000, "dur": 250, "tipo": "alerta_suave" },
+      { "ms": 32000, "dur": 350, "tipo": "segmento_tactil" }
+    ],
+    "transcript": {
+      "narrativo": [
+        { "inicioSeg": 0, "texto": "Descubre el mundo primigenio a través de este trilobite cámbrico." },
+        { "inicioSeg": 14, "texto": "Clasificado como Elrathia kingii, este artrópodo marino dominó los fondos oceánicos." },
+        { "inicioSeg": 32, "texto": "Sus segmentos articulados le permitían enrollarse como defensa ante depredadores." },
+        { "inicioSeg": 55, "texto": "Este espécimen fosilizado conserva la integridad de su escudo cefálico y pigidio." },
+        { "inicioSeg": 70, "texto": "Una joya paleontológica de más de quinientos millones de años de antigüedad." }
+      ],
+      "descriptivo": [
+        { "inicioSeg": 0, "texto": "Cuerpo ovalado y dividido longitudinalmente en tres lóbulos simétricos bien marcados." },
+        { "inicioSeg": 16, "texto": "La cabeza o céfalo tiene forma de medialuna con surcos oculares diminutos en relieve." },
+        { "inicioSeg": 40, "texto": "El tórax consta de múltiples segmentos transversales móviles que concluyen en el escudo caudal." },
+        { "inicioSeg": 62, "texto": "Tacto liso y regular, impregnado en una matriz rocosa sedimentaria de grano fino." }
+      ]
+    }
   },
-  "04A4391D7F6180": {
-    "title": "Tupuxuara Skull",
+  "tupuxuara": {
+    "id": "tupuxuara",
+    "uid": "04A4391D7F6180",
+    "nombre": "Tupuxuara Skull",
     "scientificName": "Tupuxuara leonardii",
-    "description": "El cráneo preservado destaca por su enorme cresta sagital ósea, la cual cumplía funciones cruciales de termorregulación aerodinámica y exhibición de cortejo durante el periodo Cretácico Inferior.",
-    "origin": "Cuenca del Araripe",
-    "age": "112M Años",
-    "tagId": "04:A4:39:1D:7F:61:80",
-    "signal": "EXCELENTE (-40dBm)",
-    "audioNarrator": "Voz Narrador C (Neutro)",
-    "section": "Audio Guía: Sección 06/10",
-    "duration": 252,
-    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    "descripcion": "El cráneo preservado destaca por su enorme cresta sagital ósea, la cual cumplía funciones cruciales de termorregulación aerodinámica y exhibición de cortejo durante el periodo Cretácico Inferior.",
+    "origen": "Cuenca del Araripe",
+    "antiguedad": "112M Años",
+    "duracion": 95,
+    "imagen": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23ffd700' stroke-width='3'><path d='M20 70 L85 60 L60 30 L30 20 Z' stroke-linejoin='round'/><circle cx='45' cy='52' r='4' fill='%23ffd700'/></svg>",
+    "cues": [
+      { "ms": 2000, "dur": 200, "tipo": "alerta_suave" },
+      { "ms": 40000, "dur": 400, "tipo": "cresta_vibracion" }
+    ],
+    "transcript": {
+      "narrativo": [
+        { "inicioSeg": 0, "texto": "Frente a ti se encuentra el cráneo del pterosaurio Tupuxuara leonardii." },
+        { "inicioSeg": 15, "texto": "Recuperado en la cuenca del Araripe, habitó las costas en el Cretácico Inferior." },
+        { "inicioSeg": 35, "texto": "Su asombrosa cresta no solo atraía a potenciales parejas, sino que estabilizaba su planeo." },
+        { "inicioSeg": 60, "texto": "Carecía de dientes, alimentándose probablemente de frutos y peces en bahías tranquilas." },
+        { "inicioSeg": 78, "texto": "Un testimonio extraordinario de la evolución de los reptiles voladores." }
+      ],
+      "descriptivo": [
+        { "inicioSeg": 0, "texto": "Cráneo alargado que culmina en un pico afilado y desdentado de contornos suaves." },
+        { "inicioSeg": 18, "texto": "Sobre la parte superior se proyecta una cresta laminar triangular de gran envergadura." },
+        { "inicioSeg": 42, "texto": "La cuenca ocular y las fosas nasales presentan bordes óseos profundos y definidos." },
+        { "inicioSeg": 68, "texto": "La textura fósil es ligera pero firme, típica del hueso hueco neumático de pterosaurio." }
+      ]
+    }
   },
-  "04F6DA1A7F6180": {
-    "title": "Megatherium Claw",
+  "megatherium": {
+    "id": "megatherium",
+    "uid": "04F6DA1A7F6180",
+    "nombre": "Megatherium Claw",
     "scientificName": "Megatherium americanum",
-    "description": "Esta garra fosilizada de perezoso gigante terrestre del Pleistoceno destaca por su gran tamaño y curvatura. Adaptada para excavar raíces y defenderse de depredadores en los valles andinos.",
-    "origin": "Valle de los Chillos",
-    "age": "15,000 Años",
-    "tagId": "04:F6:DA:1A:7F:61:80",
-    "signal": "EXCELENTE (-48dBm)",
-    "audioNarrator": "Voz Narrador D (Grave)",
-    "section": "Audio Guía: Sección 09/12",
-    "duration": 280,
-    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    "descripcion": "Esta garra fosilizada de perezoso gigante terrestre del Pleistoceno destaca por su gran tamaño y curvatura. Adaptada para excavar raíces y defenderse de depredadores en los valles andinos.",
+    "origen": "Valle de los Chillos",
+    "antiguedad": "15,000 Años",
+    "duracion": 100,
+    "imagen": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23ffd700' stroke-width='3'><path d='M70 20 C60 40 40 70 20 85 C40 80 75 70 85 40 Z' stroke-linejoin='round'/></svg>",
+    "cues": [
+      { "ms": 1500, "dur": 300, "tipo": "alerta_suave" },
+      { "ms": 45000, "dur": 500, "tipo": "impacto_garra" }
+    ],
+    "transcript": {
+      "narrativo": [
+        { "inicioSeg": 0, "texto": "Esta imponente garra perteneció al Megatherium americanum, perezoso gigante del Pleistoceno." },
+        { "inicioSeg": 16, "texto": "Hallada en el Valle de los Chillos, esta especie convivió con los primeros humanos andinos." },
+        { "inicioSeg": 36, "texto": "Podía alcanzar seis metros de altura al erguirse sobre sus extremidades posteriores." },
+        { "inicioSeg": 60, "texto": "Sus poderosas garras curvadas desgarraban ramas gruesas y excavaban madrigueras." },
+        { "inicioSeg": 82, "texto": "Un coloso herbívoro que dominó la megafauna de América del Sur." }
+      ],
+      "descriptivo": [
+        { "inicioSeg": 0, "texto": "Estructura ungueal curvada en arco pronunciado con una longitud de casi treinta centímetros." },
+        { "inicioSeg": 20, "texto": "La base es ensanchada y robusta, con cavidades articulares profundas para tendones fuertes." },
+        { "inicioSeg": 48, "texto": "Hacia el extremo se estrecha formando una punta roma y pesada de gran densidad." },
+        { "inicioSeg": 72, "texto": "Acabado rugoso y poroso en la base, pasando a estrías longitudinales hacia la punta." }
+      ]
+    }
   },
-  "04CAB01B7F6181": {
-    "title": "Obsidian Core",
+  "obsidian": {
+    "id": "obsidian",
+    "uid": "04CAB01B7F6181",
+    "nombre": "Obsidian Core",
     "scientificName": "Obsidiana vítrea",
-    "description": "Núcleo volcánico vítreo de alta pureza. La fractura concoidea de este espécimen facilitó la elaboración de herramientas y armas cortantes por parte de las sociedades prehispánicas en la sierra norte ecuatoriana.",
-    "origin": "Sierra de Quiscatola",
-    "age": "8,000 Años",
-    "tagId": "04:CA:B0:1B:7F:61:81",
-    "signal": "BUENA (-55dBm)",
-    "audioNarrator": "Voz Narradora E (Acento Suave)",
-    "section": "Audio Guía: Sección 11/12",
-    "duration": 195,
-    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    "descripcion": "Núcleo volcánico vítreo de alta pureza. La fractura concoidea de este espécimen facilitó la elaboración de herramientas y armas cortantes por parte de las sociedades prehispánicas en la sierra norte ecuatoriana.",
+    "origen": "Sierra de Quiscatola",
+    "antiguedad": "8,000 Años",
+    "duracion": 75,
+    "imagen": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23ffd700' stroke-width='3'><polygon points='50,15 80,45 65,85 35,85 20,45'/><line x1='50' y1='15' x2='65' y2='85'/><line x1='20' y1='45' x2='65' y2='85'/></svg>",
+    "cues": [
+      { "ms": 1000, "dur": 200, "tipo": "alerta_suave" },
+      { "ms": 30000, "dur": 300, "tipo": "filo_tactil" }
+    ],
+    "transcript": {
+      "narrativo": [
+        { "inicioSeg": 0, "texto": "Contempla este núcleo prismático de obsidiana procedente de la Sierra de Quiscatola." },
+        { "inicioSeg": 14, "texto": "Formado por el enfriamiento ultra rápido de lava rica en sílice volcánica." },
+        { "inicioSeg": 30, "texto": "Las culturas prehispánicas extraían de él navajas y puntas con filos a nivel molecular." },
+        { "inicioSeg": 50, "texto": "Este objeto fue tanto herramienta fundamental como valioso bien de intercambio ritual." },
+        { "inicioSeg": 65, "texto": "Evidencia de la maestría tecnológica lítica de los antiguos pueblos andinos." }
+      ],
+      "descriptivo": [
+        { "inicioSeg": 0, "texto": "Bloque poliédrico de vidrio volcánico negro profundo con reflejos brillantes y vítreos." },
+        { "inicioSeg": 18, "texto": "Presenta múltiples facetas longitudinales producto de la extracción percutida de láminas." },
+        { "inicioSeg": 42, "texto": "Los bordes son afilados con fracturas curvas en concha de tacto sumamente liso." },
+        { "inicioSeg": 60, "texto": "Superficie vítrea fría y reflectante, de densidad notable y brillo oscuro uniforme." }
+      ]
+    }
   }
 }

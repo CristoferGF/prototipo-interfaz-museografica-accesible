@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Digital Museum - Colección Científica EPN</title>
+  <title>Museo Digital - Colección Científica EPN</title>
   
-  <!-- Tipografías de Google Fonts para una estética premium -->
+  <!-- Tipografías de Google Fonts para estética premium -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
 <body>
 
   <!-- ==========================================================================
-       VISTA ORIGINAL DEL COMPAÑERO (Página de Inicio del Museo)
+       VISTA ORIGINAL DE INICIO (Página de Inicio del Museo - Modo Espera)
        ========================================================================== -->
   <div class="coworker-landing" id="coworker-landing-view">
     <!-- Encabezado de la Estación -->
@@ -29,13 +29,13 @@
           </svg>
         </div>
         <div class="coworker-logo-text">
-          <span class="coworker-logo-title">Digital Museum</span>
-          <span class="coworker-logo-subtitle">EPN Scientific Collection</span>
+          <span class="coworker-logo-title">Museo Digital</span>
+          <span class="coworker-logo-subtitle">Colección Científica EPN</span>
         </div>
       </div>
       <div class="coworker-sys-ready">
-        <div class="coworker-sys-dot"></div>
-        <span>System Ready</span>
+        <div class="coworker-sys-dot" id="landing-sys-dot"></div>
+        <span id="landing-sys-text">Solo control</span>
       </div>
     </header>
 
@@ -52,9 +52,9 @@
         </div>
       </div>
       
-      <h2 class="coworker-scanner-title">Ready to <span>Scan</span><br>a Piece</h2>
+      <h2 class="coworker-scanner-title">Listo para <span>escanear</span><br>una pieza</h2>
       <p class="coworker-scanner-instructions">
-        Coloca tu tarjeta de visitante o etiqueta NFC de espécimen cerca del detector para iniciar la exploración científica guiada por audio.
+        Coloca tu tarjeta de visitante o etiqueta NFC de espécimen cerca del detector. El controlador físico ESP32 reproducirá el audio por su altavoz y esta pantalla actuará como control remoto accesible.
       </p>
       
       <button class="coworker-space-action" id="coworker-space-btn" aria-label="Simular escaneo de tarjeta NFC">
@@ -65,21 +65,17 @@
     <!-- Barra de Estado Inferior -->
     <footer class="coworker-footer">
       <div class="coworker-foot-item">
-        <span class="coworker-foot-label">Station ID</span>
-        <span class="coworker-foot-value">Hub-Alpha-04</span>
+        <span class="coworker-foot-label">ID de Estación</span>
+        <span class="coworker-foot-value">Hub-Alpha-04 (ESP32)</span>
       </div>
       <div class="coworker-foot-item">
-        <span class="coworker-foot-label">Session State</span>
-        <span class="coworker-foot-value" id="coworker-session-state">Waiting_For_Input</span>
+        <span class="coworker-foot-label">Modo Operación</span>
+        <span class="coworker-foot-value" id="landing-session-mode">Solo control</span>
       </div>
       <div class="coworker-action-group">
-        <button class="coworker-action-btn" aria-label="Obtener Ayuda">
-          <svg class="coworker-btn-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 16h-2v-2h2v2zm1.07-7.75l-.9.92C12.45 11.9 12 12.5 12 14h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
-          <span>Get Help</span>
-        </button>
-        <button class="coworker-action-btn" aria-label="Cambiar idioma a Inglés">
-          <svg class="coworker-btn-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95a15.65 15.65 0 00-1.38-3.56A8.03 8.03 0 0118.92 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.34-.14 2 0 .66.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.987 7.987 0 015.08 16zm2.95-8H5.08a7.987 7.987 0 013.96-3.56 15.65 15.65 0 00-1.38 3.56zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.34-.16-2 0-.66.07-1.34.16-2h4.68c.09.66.16 1.34.16 2 0 .66-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a7.987 7.987 0 01-4.33 3.56zM16.36 14c.08-.66.14-1.34.14-2 0-.66-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
-          <span>English</span>
+        <button type="button" class="coworker-action-btn" id="landing-help-btn" aria-label="Obtener Ayuda">
+          <svg class="coworker-btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 16h-2v-2h2v2zm1.07-7.75l-.9.92C12.45 11.9 12 12.5 12 14h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+          <span>Ayuda</span>
         </button>
       </div>
     </footer>
@@ -91,74 +87,84 @@
   <div id="nfc-plugin-root"></div>
 
   <!-- ==========================================================================
-       CONSOLA DE SIMULACIÓN DE ARDUINO (Para pruebas sin placa física)
+       CONSOLA DE SIMULACIÓN ESP32 (Para pruebas sin placa física - 115200 Baud)
        ========================================================================== -->
   <div class="nfc-simulator-dashboard collapsed" id="nfc-simulator-dash">
-    <div class="nfc-sim-header" id="nfc-sim-header-trigger" aria-expanded="false" role="button" tabindex="0" aria-label="Abrir panel de simulación Arduino">
+    <div class="nfc-sim-header" id="nfc-sim-header-trigger" aria-expanded="false" role="button" tabindex="0" aria-label="Abrir panel de simulación ESP32">
       <div class="nfc-sim-title">
         <span style="display:inline-block; width:8px; height:8px; background-color:#39ff14; border-radius:50%"></span>
-        Simulador Arduino USB (Web Serial Mock)
+        Simulador ESP32 Firmware (115200 Baud Mock & Serial)
       </div>
-      <div class="nfc-sim-toggle-indicator" id="nfc-sim-toggle-icon">▲ ABRIENDO PANEL DE DESARROLLADOR</div>
+      <div class="nfc-sim-toggle-indicator" id="nfc-sim-toggle-icon">▲ ABRIR PANEL DE PRUEBAS / TERMINAL</div>
     </div>
 
     <div class="nfc-sim-body">
       <!-- Panel de Escaneo de Tarjetas NFC -->
       <div class="nfc-sim-panel">
-        <span class="nfc-sim-panel-title">Escanear Tarjetas NFC (Hardware RFID)</span>
+        <span class="nfc-sim-panel-title">Escanear Obras (Simular EVT:OBRA)</span>
         <div class="nfc-sim-buttons-grid">
-          <button class="nfc-sim-btn" data-sim="NFC_UID:044BFA197F6180">Spiral Ammonite</button>
-          <button class="nfc-sim-btn" data-sim="NFC_UID:04D0241B7F6180">Trilobite Fossil</button>
-          <button class="nfc-sim-btn" data-sim="NFC_UID:04A4391D7F6180">Tupuxuara Skull</button>
-          <button class="nfc-sim-btn" data-sim="NFC_UID:04F6DA1A7F6180">Megatherium Claw</button>
-          <button class="nfc-sim-btn" data-sim="NFC_UID:04CAB01B7F6181">Obsidian Core</button>
-          <button class="nfc-sim-btn" data-sim="NFC_UID:FFFFFFFFFFFFFF">Tarjeta Desconocida</button>
+          <button type="button" class="nfc-sim-btn" data-obra="ammonite">Spiral Ammonite</button>
+          <button type="button" class="nfc-sim-btn" data-obra="trilobite">Trilobite Fossil</button>
+          <button type="button" class="nfc-sim-btn" data-obra="tupuxuara">Tupuxuara Skull</button>
+          <button type="button" class="nfc-sim-btn" data-obra="megatherium">Megatherium Claw</button>
+          <button type="button" class="nfc-sim-btn" data-obra="obsidian">Obsidian Core</button>
+          <button type="button" class="nfc-sim-btn" data-sim="EVT:DESCONOCIDA:FFFFFFFFFFFFFF" style="border-color:#ff4444; color:#ff8888;">Tarjeta Desconocida</button>
         </div>
       </div>
 
-      <!-- Panel de Comandos de Control Arduino -->
+      <!-- Panel de Comandos de Control ESP32 -->
       <div class="nfc-sim-panel">
-        <span class="nfc-sim-panel-title">Comandos de Control (Pulsadores Físicos)</span>
+        <span class="nfc-sim-panel-title">Comandos de Control Remoto (Página → ESP32)</span>
         <div class="nfc-sim-buttons-grid">
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:PAUSE_TOGGLE">PAUSE_TOGGLE</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:STOP">STOP</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:VOL_UP">VOL_UP (+10%)</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:VOL_DOWN">VOL_DOWN (-10%)</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:SPEED_UP">SPEED_UP (+0.25x)</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:SPEED_DOWN">SPEED_DOWN (-0.25x)</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:MODE_TOGGLE">MODE_TOGGLE (Cambiar Modo)</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:PREV">PREV (Anterior)</button>
-          <button class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:NEXT">NEXT (Siguiente)</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:PLAY_PAUSE">CMD:PLAY_PAUSE</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:STOP">CMD:STOP (Hardware)</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:PREV">CMD:PREV (-10s)</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:NEXT">CMD:NEXT (+10s)</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:SEEK:30">CMD:SEEK:30</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:VOL:18">CMD:VOL:18</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:MODE:NARR">CMD:MODE:NARR</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:MODE:DESC">CMD:MODE:DESC</button>
+          <button type="button" class="nfc-sim-btn nfc-sim-btn-cmd" data-sim="CMD:HELLO">CMD:HELLO</button>
         </div>
       </div>
     </div>
 
-    <!-- Sección de Monitoreo de Terminal y Conexión USB Física -->
+    <!-- Eventos de Hardware Adicionales y Conexión USB Física -->
     <div style="display:grid; grid-template-columns: 1fr 1.2fr; gap:1.5rem; margin-top:0.5rem; border-top:1px solid #222; padding-top:0.75rem;">
       <div class="nfc-sim-panel">
-        <span class="nfc-sim-panel-title">Puerto Web Serial (Físico)</span>
+        <span class="nfc-sim-panel-title">Conexión Física USB (115200 Baudios) & Eventos</span>
         <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:0.25rem;">
-          <button class="nfc-sim-submit-btn" id="nfc-usb-connect-btn" style="background-color:#39ff14; color:#000;">
-            Conectar Dispositivo Arduino (USB)
+          <button type="button" class="nfc-sim-submit-btn" id="nfc-usb-connect-btn" style="background-color:#39ff14; color:#000;">
+            Conectar Dispositivo ESP32 (USB)
           </button>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <button type="button" class="nfc-sim-btn" data-sim="EVT:VIB:alerta_suave:250" style="flex:1;">Simular EVT:VIB</button>
+            <button type="button" class="nfc-sim-btn" data-sim="EVT:ERROR:AUDIO" style="flex:1; border-color:#ff4444; color:#ff8888;">Simular Error Audio</button>
+            <button type="button" class="nfc-sim-btn" data-sim="EVT:FIN" style="flex:1;">Simular EVT:FIN</button>
+            <button type="button" class="nfc-sim-btn" id="nfc-sim-hide-btn" style="flex:1;">Ocultar Consola</button>
+          </div>
           <div style="font-size:0.65rem; color:#aaa; line-height:1.3;">
-            * Nota: La Web Serial API requiere HTTPS o localhost, y permiso explícito del puerto.
+            * Web Serial requiere Google Chrome o Microsoft Edge. Se comunica a 115200 baudios con envío de CMD:HELLO cada 2 s.
           </div>
         </div>
       </div>
 
       <div class="nfc-sim-panel">
-        <span class="nfc-sim-panel-title">Terminal Serial Monitor (Rx / Tx)</span>
+        <span class="nfc-sim-panel-title">Monitor Serial (Rx: ESP32 → Página / Tx: Página → ESP32)</span>
         <div class="nfc-sim-console" id="nfc-sim-console">
-          <div class="nfc-sim-console-line">[SISTEMA]: Inicializado simulador de puerto serial local a 9600 baudios.</div>
+          <div class="nfc-sim-console-line">[SISTEMA]: Inicializado monitor serial a 115200 baudios. Modo actual: Solo control.</div>
         </div>
         <div class="nfc-sim-manual-input-row">
-          <input type="text" class="nfc-sim-input" id="nfc-sim-input" placeholder="Enviar comando manual (ej: CMD:VOL_UP)">
+          <input type="text" class="nfc-sim-input" id="nfc-sim-input" placeholder="Enviar trama manual (ej: CMD:VOL:20 o POS:15/90)">
           <button class="nfc-sim-submit-btn" id="nfc-sim-send-btn">Enviar</button>
         </div>
       </div>
     </div>
   </div>
+
+  <button type="button" class="nfc-sim-restore-btn" id="nfc-sim-restore-btn" hidden aria-label="Mostrar panel de pruebas">
+    Mostrar Panel de Pruebas
+  </button>
 
   <!-- ==========================================================================
        VINCULACIÓN E INTEGRACIÓN DE SCRIPTS
@@ -172,9 +178,13 @@
       const simHeaderTrigger = document.getElementById('nfc-sim-header-trigger');
       const simToggleIcon = document.getElementById('nfc-sim-toggle-icon');
       const spaceBtn = document.getElementById('coworker-space-btn');
+      const landingSysDot = document.getElementById('landing-sys-dot');
+      const landingSysText = document.getElementById('landing-sys-text');
+      const landingSessionMode = document.getElementById('landing-session-mode');
       
       // Log de la consola
       function logToConsole(message, type = 'SYS') {
+        if (!consoleNode) return;
         const line = document.createElement('div');
         line.className = 'nfc-sim-console-line';
         const timestamp = new Date().toLocaleTimeString();
@@ -184,13 +194,38 @@
       }
       window.NfcSimulatorLog = logToConsole;
 
-      // Interceptar comandos simulados de los botones
-      document.querySelectorAll('.nfc-sim-btn').forEach(btn => {
+      // Sincronizar indicadores de la landing con el estado de conexión
+      setInterval(() => {
+        if (window.NfcPlugin && window.NfcPlugin.getState) {
+          const st = window.NfcPlugin.getState();
+          const modeLabel = st.isConnected ? 'Control + página' : 'Solo control';
+          if (landingSysText && landingSysText.textContent !== modeLabel) {
+            landingSysText.textContent = modeLabel;
+            if (landingSessionMode) landingSessionMode.textContent = modeLabel;
+            if (landingSysDot) {
+              landingSysDot.style.backgroundColor = st.isConnected ? '#39ff14' : '#666';
+              landingSysDot.style.boxShadow = st.isConnected ? '0 0 8px #39ff14' : 'none';
+            }
+          }
+        }
+      }, 500);
+
+      // Botones del simulador: Escanear Obra
+      document.querySelectorAll('.nfc-sim-btn[data-obra]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const obraId = btn.getAttribute('data-obra');
+          const obraNombre = btn.textContent.trim();
+          logToConsole(`Simulando escaneo de obra: ${obraId}`, 'MOCK');
+          if (window.NfcPlugin && window.NfcPlugin.simulateCardScan) {
+            window.NfcPlugin.simulateCardScan(obraId, obraNombre);
+          }
+        });
+      });
+
+      // Botones del simulador: Comandos y Eventos
+      document.querySelectorAll('.nfc-sim-btn[data-sim]').forEach(btn => {
         btn.addEventListener('click', () => {
           const simCmd = btn.getAttribute('data-sim');
-          logToConsole(simCmd, 'TX');
-          
-          // Ejecutar el parser en el plugin aislado
           if (window.NfcPlugin && window.NfcPlugin.simulateCommand) {
             window.NfcPlugin.simulateCommand(simCmd);
           }
@@ -204,7 +239,6 @@
       function sendManualCommand() {
         const val = manualInput.value.trim();
         if (val) {
-          logToConsole(val, 'MANUAL');
           if (window.NfcPlugin && window.NfcPlugin.simulateCommand) {
             window.NfcPlugin.simulateCommand(val);
           }
@@ -220,7 +254,7 @@
 
       // Botón físico USB serial
       document.getElementById('nfc-usb-connect-btn').addEventListener('click', () => {
-        logToConsole("Solicitando permisos del puerto USB...", 'USB');
+        logToConsole("Solicitando conexión al puerto serial (115200 baudios)...", 'USB');
         if (window.NfcPlugin && window.NfcPlugin.requestHardwareConnection) {
           window.NfcPlugin.requestHardwareConnection();
         }
@@ -232,40 +266,49 @@
         if (e.key === 'Enter' || e.key === ' ') {
           toggleSimulatorPanel();
           e.preventDefault();
+          e.stopPropagation();
         }
       });
+
+      const simHideBtn = document.getElementById('nfc-sim-hide-btn');
+      const simRestoreBtn = document.getElementById('nfc-sim-restore-btn');
+      if (simHideBtn && simRestoreBtn) {
+        simHideBtn.addEventListener('click', () => {
+          simDashboard.classList.add('nfc-sim-hidden');
+          simRestoreBtn.hidden = false;
+        });
+        simRestoreBtn.addEventListener('click', () => {
+          simDashboard.classList.remove('nfc-sim-hidden');
+          simRestoreBtn.hidden = true;
+        });
+      }
+
+      const landingHelpBtn = document.getElementById('landing-help-btn');
+      if (landingHelpBtn) {
+        landingHelpBtn.addEventListener('click', () => {
+          if (window.NfcPlugin && window.NfcPlugin.openHelp) {
+            window.NfcPlugin.openHelp();
+          }
+        });
+      }
 
       function toggleSimulatorPanel() {
         const isCollapsed = simDashboard.classList.toggle('collapsed');
         simHeaderTrigger.setAttribute('aria-expanded', !isCollapsed);
-        simToggleIcon.textContent = isCollapsed ? '▲ ABRIENDO PANEL DE DESARROLLADOR' : '▼ CERRANDO PANEL DE DESARROLLADOR';
-        logToConsole(isCollapsed ? "Consola replegada." : "Consola expandida.", 'SYS');
+        simToggleIcon.textContent = isCollapsed ? '▲ ABRIR PANEL DE PRUEBAS / TERMINAL' : '▼ CERRAR PANEL DE PRUEBAS / TERMINAL';
       }
 
-      // Vincular Tecla Espacio y Botón Central de Escaneo
+      // Vincular Botón Central de Escaneo
       function triggerInitialScan() {
         logToConsole("Simulando detección de tarjeta NFC...", 'NFC');
-        if (window.NfcPlugin && window.NfcPlugin.simulateCommand) {
-          // Escanea la Spiral Ammonite por defecto
-          window.NfcPlugin.simulateCommand('NFC_UID:044BFA197F6180');
+        if (window.NfcPlugin && window.NfcPlugin.simulateCardScan) {
+          window.NfcPlugin.simulateCardScan('ammonite', 'Spiral Ammonite');
         }
       }
 
       spaceBtn.addEventListener('click', triggerInitialScan);
-      
-      // Capturar tecla Espacio a nivel global cuando el visualizador principal del plugin está inactivo
-      window.addEventListener('keydown', (e) => {
-        // Solo disparar si no se está escribiendo en el input de comandos o si la UI no está activa
-        if (e.key === ' ' && document.activeElement !== manualInput) {
-          const pluginState = window.NfcPlugin ? window.NfcPlugin.getState() : {};
-          if (!pluginState.isActive) {
-            triggerInitialScan();
-            e.preventDefault();
-          }
-        }
-      });
 
-      // Vincular MutationObserver para detectar si el plugin se activa u oculta y sincronizar estados de UI de la landpage
+      // Ocultar landing y mostrar espejo cuando el plugin se activa
       const targetNode = document.getElementById('nfc-plugin-root');
       const observerOptions = { attributes: true, attributeFilter: ['class'] };
       
@@ -274,24 +317,28 @@
           if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
             const isPluginActive = targetNode.classList.contains('nfc-active');
             const coworkerLanding = document.getElementById('coworker-landing-view');
-            const sessionState = document.getElementById('coworker-session-state');
             
             if (isPluginActive) {
               coworkerLanding.style.opacity = '0';
               coworkerLanding.style.pointerEvents = 'none';
-              sessionState.textContent = 'EXPLORING_PIECE_ACTIVE';
-              logToConsole('Plugin de Accesibilidad Activado: Ocultando vista base.', 'SYS');
             } else {
               coworkerLanding.style.opacity = '1';
               coworkerLanding.style.pointerEvents = 'auto';
-              sessionState.textContent = 'WAITING_FOR_INPUT';
-              logToConsole('Plugin de Accesibilidad Pasivo: Restaurando vista de espera.', 'SYS');
             }
           }
         });
       });
       
       observer.observe(targetNode, observerOptions);
+
+      // Chequeo inicial
+      if (targetNode.classList.contains('nfc-active')) {
+        const coworkerLanding = document.getElementById('coworker-landing-view');
+        if (coworkerLanding) {
+          coworkerLanding.style.opacity = '0';
+          coworkerLanding.style.pointerEvents = 'none';
+        }
+      }
     });
   </script>
 </body>
